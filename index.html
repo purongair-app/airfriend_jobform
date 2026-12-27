@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ใบสมัครงานออนไลน์ — ร้านเพื่อนแอร์เซอร์วิส</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="badge">รับสมัครพนักงาน · เริ่มงาน 4 มกราคม 2570</div>
+      <h1>ร้านเพื่อนแอร์เซอร์วิส</h1>
+      <p>แบบฟอร์มใบสมัครงานออนไลน์ (5 ขั้นตอน)</p>
+    </header>
+
+    <div class="stepper" id="stepper">
+      <div class="step-item active" data-step="1"><span>1</span><small>ตำแหน่ง &amp; ทักษะ</small></div>
+      <div class="step-item" data-step="2"><span>2</span><small>ข้อมูลส่วนตัว</small></div>
+      <div class="step-item" data-step="3"><span>3</span><small>ติดต่อ &amp; ที่อยู่</small></div>
+      <div class="step-item" data-step="4"><span>4</span><small>การศึกษา &amp; งาน</small></div>
+      <div class="step-item" data-step="5"><span>5</span><small>เพิ่มเติม &amp; ส่ง</small></div>
+    </div>
+
+    <form id="applicationForm" novalidate>
+      <!-- Step 1: Position & Required Skills -->
+      <section class="form-step active" data-step="1">
+        <h2>ขั้นตอนที่ 1: ตำแหน่งที่สมัครและความสามารถ</h2>
+        <div class="field-group">
+          <label>ตำแหน่งที่ต้องการสมัคร <span class="req">*</span></label>
+          <div class="radio-grid">
+            <label class="card-choice"><input type="radio" name="position" value="ช่างแอร์" required /><span>ช่างแอร์</span></label>
+            <label class="card-choice"><input type="radio" name="position" value="ช่างไฟฟ้า" /><span>ช่างไฟฟ้า</span></label>
+            <label class="card-choice"><input type="radio" name="position" value="ผู้ช่วยช่าง" /><span>ผู้ช่วยช่าง</span></label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>ความสามารถ — ช่างแอร์ (เลือกอย่างน้อย 1 ข้อ) <span class="req">*</span></label>
+          <div class="check-grid" data-skill-group="air">
+            <label class="check-item"><input type="checkbox" name="skill_air" value="ล้างแอร์" /><span>ล้างแอร์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_air" value="ติดตั้งแอร์" /><span>ติดตั้งแอร์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_air" value="ซ่อม/ตรวจเช็กแอร์" /><span>ซ่อม/ตรวจเช็กแอร์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_air" value="เติมน้ำยาแอร์" /><span>เติมน้ำยาแอร์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_air" value="ยังไม่มีพื้นฐาน (พร้อมเรียนรู้)" /><span>ยังไม่มีพื้นฐาน (พร้อมเรียนรู้)</span></label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>ความสามารถ — ช่างไฟฟ้า (เลือกอย่างน้อย 1 ข้อ) <span class="req">*</span></label>
+          <div class="check-grid" data-skill-group="electric">
+            <label class="check-item"><input type="checkbox" name="skill_electric" value="เดินสายไฟ" /><span>เดินสายไฟ</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_electric" value="ติดตั้งปลั๊ก/สวิตช์/ไฟ" /><span>ติดตั้งปลั๊ก/สวิตช์/ไฟ</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_electric" value="ติดตั้ง/เช็กตู้คอนซูมเมอร์" /><span>ติดตั้ง/เช็กตู้คอนซูมเมอร์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_electric" value="ตรวจเช็กระบบไฟบ้าน" /><span>ตรวจเช็กระบบไฟบ้าน</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_electric" value="ยังไม่มีพื้นฐาน (พร้อมเรียนรู้)" /><span>ยังไม่มีพื้นฐาน (พร้อมเรียนรู้)</span></label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label>ความสามารถ — ผู้ช่วยช่าง (เลือกอย่างน้อย 1 ข้อ) <span class="req">*</span></label>
+          <div class="check-grid" data-skill-group="helper">
+            <label class="check-item"><input type="checkbox" name="skill_helper" value="เตรียมเครื่องมือ/อุปกรณ์" /><span>เตรียมเครื่องมือ/อุปกรณ์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_helper" value="ช่วยยก/จับอุปกรณ์" /><span>ช่วยยก/จับอุปกรณ์</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_helper" value="ดูแลความสะอาดหน้างาน" /><span>ดูแลความสะอาดหน้างาน</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_helper" value="ขึ้นที่สูง/บันไดได้" /><span>ขึ้นที่สูง/บันไดได้</span></label>
+            <label class="check-item"><input type="checkbox" name="skill_helper" value="พร้อมเรียนรู้หน้างานทุกอย่าง" /><span>พร้อมเรียนรู้หน้างานทุกอย่าง</span></label>
+          </div>
+        </div>
+
+        <div class="error-msg" id="err-step-1"></div>
+      </section>
+
+      <!-- Step 2: Personal Info -->
+      <section class="form-step" data-step="2">
+        <h2>ขั้นตอนที่ 2: ข้อมูลส่วนตัว</h2>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="prefix">คำนำหน้า <span class="req">*</span></label>
+            <select id="prefix" name="prefix" required>
+              <option value="">-- เลือก --</option>
+              <option value="นาย">นาย</option>
+              <option value="นาง">นาง</option>
+              <option value="นางสาว">นางสาว</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="nickname">ชื่อเล่น <span class="req">*</span></label>
+            <input type="text" id="nickname" name="nickname" placeholder="เช่น บ่าว / แบงค์" required />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="fullName">ชื่อ-นามสกุล <span class="req">*</span></label>
+          <input type="text" id="fullName" name="fullName" placeholder="กรอกชื่อและนามสกุลจริง" required />
+        </div>
+
+        <div class="grid-3">
+          <div class="field-group">
+            <label for="birthDay">วันเกิด <span class="req">*</span></label>
+            <input type="number" id="birthDay" min="1" max="31" placeholder="1-31" required />
+          </div>
+          <div class="field-group">
+            <label for="birthMonth">เดือนเกิด <span class="req">*</span></label>
+            <select id="birthMonth" required>
+              <option value="">-- เดือน --</option>
+              <option value="01">มกราคม</option>
+              <option value="02">กุมภาพันธ์</option>
+              <option value="03">มีนาคม</option>
+              <option value="04">เมษายน</option>
+              <option value="05">พฤษภาคม</option>
+              <option value="06">มิถุนายน</option>
+              <option value="07">กรกฎาคม</option>
+              <option value="08">สิงหาคม</option>
+              <option value="09">กันยายน</option>
+              <option value="10">ตุลาคม</option>
+              <option value="11">พฤศจิกายน</option>
+              <option value="12">ธันวาคม</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="birthYearBE">ปีเกิด (พ.ศ.) <span class="req">*</span></label>
+            <input type="number" id="birthYearBE" min="2480" max="2570" placeholder="เช่น 2543" required />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="age">อายุ (ปี) — คำนวณอัตโนมัติ</label>
+            <input type="text" id="age" name="age" readonly placeholder="ระบบคำนวณจาก พ.ศ." />
+          </div>
+          <div class="field-group">
+            <label for="idCard">เลขประจำตัวประชาชน (13 หลัก) <span class="req">*</span></label>
+            <input type="text" id="idCard" name="idCard" maxlength="13" inputmode="numeric" placeholder="XXXXXXXXXXXXX" required />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="maritalStatus">สถานภาพการสมรส</label>
+            <select id="maritalStatus" name="maritalStatus">
+              <option value="โสด">โสด</option>
+              <option value="สมรส">สมรส</option>
+              <option value="หย่าร้าง/หม้าย">หย่าร้าง/หม้าย</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="militaryStatus">สถานภาพทางทหาร</label>
+            <select id="militaryStatus" name="militaryStatus">
+              <option value="ผ่านการเกณฑ์ทหารแล้ว">ผ่านการเกณฑ์ทหารแล้ว</option>
+              <option value="ได้รับการยกเว้น / รด.">ได้รับการยกเว้น / รด.</option>
+              <option value="รอเกณฑ์">รอเกณฑ์</option>
+              <option value="ไม่เกี่ยวข้อง">ไม่เกี่ยวข้อง</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="error-msg" id="err-step-2"></div>
+      </section>
+
+      <!-- Step 3: Contact & Address -->
+      <section class="form-step" data-step="3">
+        <h2>ขั้นตอนที่ 3: ข้อมูลติดต่อและที่อยู่</h2>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="phone">เบอร์โทรศัพท์ <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" maxlength="10" inputmode="numeric" placeholder="08XXXXXXXX" required />
+          </div>
+          <div class="field-group">
+            <label for="lineId">LINE ID</label>
+            <input type="text" id="lineId" name="lineId" placeholder="ไอดีไลน์สำหรับติดต่อกลับ" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="address">ที่อยู่ปัจจุบัน <span class="req">*</span></label>
+          <textarea id="address" name="address" rows="3" placeholder="บ้านเลขที่ หมู่ ซอย ถนน ตำบล อำเภอ จังหวัด" required></textarea>
+        </div>
+
+        <div class="error-msg" id="err-step-3"></div>
+      </section>
+
+      <!-- Step 4: Education & Work History -->
+      <section class="form-step" data-step="4">
+        <h2>ขั้นตอนที่ 4: การศึกษาและประวัติการทำงาน</h2>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="education">ระดับการศึกษาสูงสุด</label>
+            <select id="education" name="education">
+              <option value="ม.3">ม.3</option>
+              <option value="ม.6">ม.6</option>
+              <option value="ปวช.">ปวช.</option>
+              <option value="ปวส.">ปวส.</option>
+              <option value="ปริญญาตรี">ปริญญาตรี</option>
+              <option value="อื่นๆ">อื่นๆ</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="gradYear">ปีที่จบการศึกษา (พ.ศ.)</label>
+            <input type="text" id="gradYear" name="gradYear" placeholder="เช่น 2566" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="school">ชื่อสถานศึกษา</label>
+            <input type="text" id="school" name="school" placeholder="ชื่อโรงเรียน / วิทยาลัย" />
+          </div>
+          <div class="field-group">
+            <label for="major">สาขาวิชา / แผนก</label>
+            <input type="text" id="major" name="major" placeholder="เช่น ช่างไฟฟ้ากำลัง" />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="certText">ใบรับรอง / ใบเซอร์ (ถ้ามี)</label>
+            <input type="text" id="certText" name="certText" placeholder="เช่น หนังสือรับรองความรู้ความสามารถ" />
+          </div>
+          <div class="field-group">
+            <label for="experienceYears">ประสบการณ์ช่างแอร์/ช่างไฟ (ปี)</label>
+            <input type="text" id="experienceYears" name="experienceYears" placeholder="เช่น 2 ปี หรือ ไม่มี" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="row-between">
+            <label>ประวัติการทำงาน</label>
+            <button type="button" class="btn-secondary btn-sm" id="addWorkBtn">+ เพิ่มประวัติการทำงาน</button>
+          </div>
+          <div id="workHistoryList"></div>
+        </div>
+
+        <div class="error-msg" id="err-step-4"></div>
+      </section>
+
+      <!-- Step 5: Driving, Salary & Submit -->
+      <section class="form-step" data-step="5">
+        <h2>ขั้นตอนที่ 5: ข้อมูลเพิ่มเติมและส่งใบสมัคร</h2>
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="canDrive">สามารถขับรถยนต์ได้หรือไม่</label>
+            <select id="canDrive" name="canDrive">
+              <option value="ขับได้">ขับได้</option>
+              <option value="ขับไม่ได้">ขับไม่ได้</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="hasLicense">มีใบขับขี่รถยนต์หรือไม่</label>
+            <select id="hasLicense" name="hasLicense">
+              <option value="มี">มี</option>
+              <option value="ไม่มี">ไม่มี</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="expectedSalary">เงินเดือนที่คาดหวัง (บาท)</label>
+            <input type="number" id="expectedSalary" name="expectedSalary" placeholder="เช่น 15000" />
+          </div>
+          <div class="field-group">
+            <label for="startDate">วันที่สะดวกเริ่มงาน</label>
+            <input type="text" id="startDate" name="startDate" value="04/01/2570" />
+          </div>
+        </div>
+
+        <div class="note-box">
+          <strong>เอกสารประกอบการสมัคร (สำเนาบัตรประชาชน / ใบขับขี่ / ใบเซอร์ / รูปถ่ายหน้าตรง)</strong><br />
+          สามารถส่งเพิ่มเติมให้ร้านเพื่อนแอร์เซอร์วิสทาง LINE หลังส่งใบสมัครนี้ได้เลย เพื่อความรวดเร็วและไม่ต้องล็อกอิน Google
+        </div>
+
+        <div class="error-msg" id="err-step-5"></div>
+      </section>
+
+      <div class="nav-buttons">
+        <button type="button" class="btn-secondary" id="prevBtn">ย้อนกลับ</button>
+        <button type="button" class="btn-primary" id="nextBtn">ถัดไป</button>
+        <button type="submit" class="btn-success" id="submitBtn" style="display:none;">ส่งใบสมัครงาน ✓</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Success Modal (Only Close & Refresh buttons) -->
+  <div class="modal-backdrop" id="successModal" style="display:none;">
+    <div class="modal-card">
+      <div class="modal-icon">✓</div>
+      <h3>ส่งใบสมัครสำเร็จ</h3>
+      <p>ขอบคุณที่สมัครงานกับ ร้านเพื่อนแอร์เซอร์วิส<br />รอร้านติดต่อกลับ เพื่อสัมภาษณ์งาน ขอบคุณค่ะ</p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="closeModalBtn">ปิด</button>
+        <button type="button" class="btn-primary" id="refreshPageBtn">รีเฟรชหน้า</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
